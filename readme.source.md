@@ -2,7 +2,7 @@
 <div
   style={{
     display: 'flex',
-    position: 'relative',
+    position: 'reative',
     width: 820,
     height: 520,
     background: '#05080c',
