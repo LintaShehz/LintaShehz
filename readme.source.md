@@ -9,7 +9,7 @@
     alignItems: 'center',
     justifyContent: 'center',
     overflow: 'hidden',
-    fontFamily: 'monospace',
+    fontFamily: 'monospace,
   }}
 >
   <style>{`
